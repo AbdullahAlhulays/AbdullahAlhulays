@@ -12,7 +12,7 @@ Software engineering · Applied AI & machine learning · Commercial products
 ## AI & Machine Learning
 
 - **[OnKith](https://github.com/YahyaAlsharif/OnKith)** — team edge-AI project combining local speech recognition, INT8 ONNX PII detection, model optimization and evaluation. My work: [live pipeline integration](https://github.com/YahyaAlsharif/OnKith/commit/8ce8c0feb) and speech-backend experiments ([Canary](https://github.com/YahyaAlsharif/OnKith/commit/ab0da9fc2), [Parakeet](https://github.com/YahyaAlsharif/OnKith/commit/b439370f5)). Training, quantization and evaluation are wider team contributions.
-- **Kaggle Machine Learning Portfolio** — [Kaggle work](https://www.kaggle.com/abdullahhalees). Competition-organized GitHub curation is in progress, with submission-to-version verification and publication-rule review before code release.
+- **Kaggle Machine Learning Portfolio** — 13 complete recovered, reconstructed and proposed notebooks covering vision, Arabic NLP, tabular learning, forecasting and agents. Public release awaits private-competition clearance. [Kaggle profile](https://www.kaggle.com/abdullahhalees)
 
 ## Software Engineering Projects
 
